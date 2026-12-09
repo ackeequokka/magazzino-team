@@ -10,6 +10,11 @@ public class ProdottoElettronico extends Prodotto {
         return mesiGaranzia;
     }
 
+    public static double discountPrice(int price, double discount) {
+        double multiplier = 1 - (discount / 100);
+        return price * multiplier;
+    }
+
     @Override
     public String descrivi() {
         return "[Elettronico] " + super.descrivi() + " | Garanzia: " + mesiGaranzia + " mesi";
